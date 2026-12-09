@@ -1,13 +1,13 @@
 {
   "##": "由 scripts/gen-packaging.sh 渲染（别直接手改）。落点：自建 bucket 仓库 nekoleamo/scoop-mnemo/bucket/mnemo.json",
-  "version": "0.5.6",
+  "version": "0.5.7",
   "description": "Local-first memory layer for coding agents (single SQLite file, zero model at runtime)",
   "homepage": "https://github.com/nekoleamo/mnemo",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nekoleamo/mnemo/releases/download/v0.5.6/mnemo_v0.5.6_windows_amd64.zip",
-      "hash": "sha256:460ff95077d7e021106a73b098b200598a12eba3eecc453c6ee9880f09f2e1d3"
+      "url": "https://github.com/nekoleamo/mnemo/releases/download/v0.5.7/mnemo_v0.5.7_windows_amd64.zip",
+      "hash": "sha256:a644848ef3482c501bcd35a8bc8205fd461c75d5654cea1829e89c9816d55107"
     }
   },
   "bin": "mnemo.exe",
